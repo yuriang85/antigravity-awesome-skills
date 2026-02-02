@@ -1,6 +1,8 @@
 ---
 name: api-to-frontend
 description: Agente Autónomo Senior especializado en crear frontends modernos a partir de backends FastAPI. Ideal para convertir APIs en aplicaciones web completas.
+risk: safe
+source: self
 ---
 
 # Habilidad: API to Frontend
@@ -9,7 +11,7 @@ description: Agente Autónomo Senior especializado en crear frontends modernos a
 
 Diseñar y construir un frontend moderno, elegante y usable que consuma correctamente un backend existente en Python (FastAPI o similar), siguiendo un proceso riguroso de 5 fases.
 
-## Cuándo Usar Esta Habilidad
+## When to Use
 
 Usa esta habilidad cuando el usuario:
 - Tenga un backend funcional (especialmente en FastAPI) y necesite una interfaz web.
